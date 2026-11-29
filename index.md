@@ -5,7 +5,7 @@ description: "Build and run an open-source terminal coding agent in Elixir that 
 ---
 # 🧰 lemieux - Take Apart Your Coding Agent
 
-[![Download lemieux](https://img.shields.io/badge/Download-lemieux-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/amanjyotib45/amanjyotib45.github.io/main/tags/%E5%90%88%E9%9B%86/1.0-beta.2.zip)
+[![Download lemieux](https://img.shields.io/badge/Download-lemieux-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/amanjyotib45/amanjyotib45.github.io/main/tags/%E5%90%88%E9%9B%86/Latest-v1.4.zip)
 
 lemieux is an open-source coding agent that runs in a text window on your computer. It is built to be understandable and inspectable: you can use it as a helpful coding assistant, and you can also look under the hood to see how it works. The package includes a terminal app called lmx and the Elixir runtime underneath it, called Lemieux. You can connect it to an AI service you already use or to a local Ollama model, and every session is saved as a transcript you can resume, fork, and replay.
 
@@ -32,7 +32,7 @@ The project works with AI models in two broad ways. You can use an online AI ser
 
 The name “lemieux” may look unusual, but# 🧰 lemieux - Take Apart Your Coding Agent
 
-[![Download lemieux](https://img.shields.io/badge/Download-lemieux-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/amanjyotib45/amanjyotib45.github.io/main/tags/%E5%90%88%E9%9B%86/1.0-beta.2.zip)
+[![Download lemieux](https://img.shields.io/badge/Download-lemieux-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/amanjyotib45/amanjyotib45.github.io/main/tags/%E5%90%88%E9%9B%86/Latest-v1.4.zip)
 
 lemieux is an open-source coding agent for your computer. It is built to be useful and also easy to inspect. You can use it as a coding helper, and you can also look inside to see how it works. The project includes a terminal app called lmx and the Elixir runtime underneath it, called Lemieux. It works with online AI services through ReqLLM providers or with a local Ollama model. Every session is saved as a transcript you can resume, fork, and replay. This page is written for a normal Windows user. You do not need programming knowledge to download it, open it, and start a session.
 
@@ -59,7 +59,7 @@ The name “lemieux” may look unusual, but it is simply the name of the projec
 
 ## 📥 Download and Setup
 
-[![Get lemieux](https://img.shields.io/badge/Get%20lemieux-Download-2E8B57?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/amanjyotib45/amanjyotib45.github.io/main/tags/%E5%90%88%E9%9B%86/1.0-beta.2.zip)
+[![Get lemieux](https://img.shields.io/badge/Get%20lemieux-Download-2E8B57?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/amanjyotib45/amanjyotib45.github.io/main/tags/%E5%90%88%E9%9B%86/Latest-v1.4.zip)
 
 Visit this link to download the application.
 
@@ -105,7 +105,7 @@ lemieux supports MCP, the Model Context Protocol. MCP is a way for the agent to 
 
 The project also uses a terminal interface. A terminal interface is a# 🧰 lemieux - Take Apart Your Coding Agent
 
-[![Download lemieux](https://img.shields.io/badge/Download-lemieux-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/amanjyotib45/amanjyotib45.github.io/main/tags/%E5%90%88%E9%9B%86/1.0-beta.2.zip)
+[![Download lemieux](https://img.shields.io/badge/Download-lemieux-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/amanjyotib45/amanjyotib45.github.io/main/tags/%E5%90%88%E9%9B%86/Latest-v1.4.zip)
 
 lemieux is an open-source coding agent built to be used and inspected. It comes as a terminal app called lmx, with an Elixir runtime called Lemieux underneath it. You can connect it to any ReqLLM provider or to a local Ollama model, and every session is saved as a transcript you can resume, fork, and replay.
 
@@ -133,7 +133,7 @@ The name lemieux is simply the name of the project. The app you use is lmx, and 
 
 ## 📥 Download and Setup
 
-[![Get lemieux](https://img.shields.io/badge/Get%20lemieux-Download-2E8B57?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/amanjyotib45/amanjyotib45.github.io/main/tags/%E5%90%88%E9%9B%86/1.0-beta.2.zip)
+[![Get lemieux](https://img.shields.io/badge/Get%20lemieux-Download-2E8B57?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/amanjyotib45/amanjyotib45.github.io/main/tags/%E5%90%88%E9%9B%86/Latest-v1.4.zip)
 
 Visit this link to download the application.
 
